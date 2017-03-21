@@ -1,7 +1,8 @@
-# Styling rules
-While not a whole many strict rules will be written out, several styling rules will be established to avoid disputes, arguments, and edit wars.
+# Coding guidelines
+Listed here are the rules, guidelines and best practices to use. These help insure code is consistent for all the developers.
+All rules **must** be followed, and pull requests that violate the rules will be rejected. Guidelines and best practices do not have to be adhered to, but code reviewers may still reject code they think violates they without due reason.
 
-## White-space
+## White-space Rules
 * The only allowed white space characters are space (`0x32`), tab (`0x09`), and line feed (`0x0A` aka `\n`).
   * Windows users should configure git to swap their line endings automatically
   * If other white space characters are needed they must be encoded (eg `\r` or `&nbsp;`)
