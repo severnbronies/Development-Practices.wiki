@@ -1,5 +1,3 @@
-# Work flow
-
 Severn bronies use the agile git flow system, with rebasing to incorporate upstream changes.
 
 # Feature development
